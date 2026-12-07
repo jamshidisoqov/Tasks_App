@@ -146,8 +146,10 @@ fun NoteEditor(id: Long, onClose: () -> Unit) {
             savedId = dao.upsert(n.copy(id = savedId, updatedAt = System.currentTimeMillis()))
         }
     }
-    DisposableEffect(Unit) { onDispose { persist() } }
-    BackHandler { onClose() }
+    // Hide the keyboard on the way out, or it stays up over the notes grid.
+    val keyboard = androidx.compose.ui.platform.LocalSoftwareKeyboardController.current
+    DisposableEffect(Unit) { onDispose { keyboard?.hide(); persist() } }
+    BackHandler { keyboard?.hide(); onClose() }
     val n = note ?: return
     val bg = NoteColors[n.color.coerceIn(0, NoteColors.lastIndex)]
     Column(Modifier.fillMaxSize().background(bg).imePadding()) {
