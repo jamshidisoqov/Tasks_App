@@ -1,59 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">UpTodo</string>
-    <string name="back">Back</string>
-    <string name="next">Next</string>
-    <string name="welcome_to_uptodo">Welcome to UpTodo</string>
-    <string name="create_new_account">Please login to your account or create new account to continue</string>
-    <string name="create_account">Create Account</string>
-    <string name="enter_your_username">Enter your Username</string>
-    <string name="password">Password</string>
-    <string name="password_confirm">Confirm password</string>
-    <string name="register">Register</string>
-    <string name="home">Home</string>
-    <string name="profile">Profile</string>
-    <string name="task_date">Task Date</string>
-    <string name="task_time">Task Time</string>
-    <string name="task_category">Task Category</string>
-    <string name="task_priority">Task Priority</string>
-    <string name="add_task">Add Task</string>
-    <string name="do_math_homework">Do math homework</string>
-    <string name="description">Description</string>
-    <string name="choose_category">Choose category</string>
-    <string name="add_task_priority">Task Priority</string>
-    <string name="cancel">Cancel</string>
-    <string name="save">Save</string>
-    <string name="edit_task">Edit task</string>
-    <string name="edit">Edit</string>
-    <string-array name="status_tasks">
-        <item>Tasks</item>
-        <item>Completed</item>
-        <item>Incomplete</item>
-    </string-array>
-    <string name="completed_task_message">Did you actually complete the task?</string>
-    <string name="in_completed_task_message">Are you sure you want to restart the task?</string>
-    <string name="account">Account</string>
-    <string name="change_account_name">Change account name</string>
-    <string name="change_image">Change account Image</string>
-    <string name="about_us">About US</string>
-    <string name="help"><![CDATA[Help & Feedback]]></string>
-    <string name="support_us">Support US</string>
-    <string name="name">Name</string>
-    <string name="app_version">Version:1.1</string>
-    <string name="developer">Developer from Isoqov Jamshid</string>
-    <string name="contact_us"><![CDATA[Contact & Feedback]]></string>
-    <string name="share">Share App</string>
-    <string name="general">General</string>
-
-    <string-array name="intro_titles">
-        <item>Manage your tasks</item>
-        <item>Create daily routine</item>
-        <item>Organized your tasks</item>
-    </string-array>
-
-    <string-array name="intro_subtitles">
-        <item>You can easily manage all of your daily tasks in DoMe for free</item>
-        <item>In Uptodo  you can create your personalized routine to stay productive</item>
-        <item>You can organize your daily tasks by adding your tasks into separate categories</item>
-    </string-array>
-
+    <string name="app_name">Reja</string>
+    <string name="channel_reminders">Eslatmalar</string>
+    <string name="reminder_text">Vazifa vaqti keldi</string>
+    <string name="mark_done">Bajarildi</string>
+    <string name="tab_tasks">Vazifalar</string>
+    <string name="tab_notes">Qaydlar</string>
+    <string name="tab_focus">Fokus</string>
+    <string name="good_morning">Xayrli tong</string>
+    <string name="good_afternoon">Xayrli kun</string>
+    <string name="good_evening">Xayrli kech</string>
+    <string name="v_today">Bugun</string>
+    <string name="v_upcoming">Kelgusi</string>
+    <string name="v_all">Hammasi</string>
+    <string name="v_done">Bajarilgan</string>
+    <string name="today">Bugun</string>
+    <string name="tomorrow">Ertaga</string>
+    <string name="yesterday">Kecha</string>
+    <string name="next_week">Keyingi hafta</string>
+    <string name="s_overdue">Muddati o\'tgan</string>
+    <string name="s_later">Keyinroq</string>
+    <string name="s_someday">Sanasiz</string>
+    <string name="deleted">Vazifa o\'chirildi</string>
+    <string name="undo">Qaytarish</string>
+    <string name="clear_done">Bajarilganlarni tozalash</string>
+    <string name="empty_today">Bugun uchun hammasi tayyor!</string>
+    <string name="empty_tasks">Bu yerda vazifa yo\'q</string>
+    <string name="quick_hint">Yozib ko\'ring: \"Hisobot ertaga 9:30 !1 #ish\"</string>
+    <string name="quick_placeholder">Yangi vazifa…</string>
+    <string name="new_list">Yangi ro\'yxat</string>
+    <string name="list_name">Nomi</string>
+    <string name="create">Yaratish</string>
+    <string name="cancel">Bekor</string>
+    <string name="delete">O\'chirish</string>
+    <string name="delete_list_q">\"%s\" o\'chirilsinmi?</string>
+    <string name="delete_list_body">Vazifalar o\'chmaydi, ular Kiruvchiga o\'tadi.</string>
+    <string name="task_title">Nima qilish kerak?</string>
+    <string name="add_note">Izoh qo\'shish</string>
+    <string name="date">Sana</string>
+    <string name="pick">Tanlash…</string>
+    <string name="no_date">Sanasiz</string>
+    <string name="reminder">Eslatma</string>
+    <string name="set_time">Vaqt qo\'yish</string>
+    <string name="no_time">Vaqtni olib tashlash</string>
+    <string name="priority">Muhimlik</string>
+    <string name="none">Yo\'q</string>
+    <string name="repeat">TAKRORLASH</string>
+    <string name="r_none">Yo\'q</string>
+    <string name="r_daily">Har kuni</string>
+    <string name="r_weekdays">Ish kunlari</string>
+    <string name="r_weekly">Har hafta</string>
+    <string name="r_monthly">Har oy</string>
+    <string name="list">RO\'YXAT</string>
+    <string name="inbox">Kiruvchi</string>
+    <string name="subtasks">KICHIK VAZIFALAR</string>
+    <string name="add_subtask">Qadam qo\'shish</string>
+    <string name="search_notes">Qaydlardan qidirish</string>
+    <string name="empty_notes">Fikrlaringizni shu yerga yozing</string>
+    <string name="nothing_found">Hech narsa topilmadi</string>
+    <string name="note_title">Sarlavha</string>
+    <string name="note_body">Qayd…</string>
+    <string name="ph_focus">Fokus</string>
+    <string name="ph_short">Qisqa tanaffus</string>
+    <string name="ph_long">Uzun tanaffus</string>
+    <string name="round_n">%d-raund</string>
+    <string name="today_focus">BUGUNGI FOKUS</string>
+    <string name="minutes_n">%d daqiqa</string>
+    <string name="week_done">HAFTADA BAJARILDI</string>
 </resources>
